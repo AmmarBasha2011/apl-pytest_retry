@@ -1,0 +1,20 @@
+{
+  "name": "pytest_retry",
+  "package": "pytest-retry",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_retry — مكتبة pytest_retry للغة APL للغة APL",
+  "description": "مكتبة pytest_retry للغة APL. كلمات عربية للغة APL تلف حزمة pytest_retry.",
+  "entry": "pytest_retry_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-retry"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_retry"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_retry"
+}
